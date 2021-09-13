@@ -1,6 +1,15 @@
-<b>User investigation One</b><br><br>
-<b>Design Process</b><br><br>
-<b>Wireframe</b><br><br>
-<b>Figma Prototype</b><br><br>
-<b>User Test One with Figma Prototype</b><br><br>
-......to be continue<br><br>
+# User investigation One
+We found participants of different backgrounds and different ages in China. In order to figure out users' needs in the late epidemic period and to find the using scenario of the product, interview questions are designed to find out users' daily habits, preferences, and their concerns, some questions contain comparation with early epidemic time. 
+![](https://lh3.google.com/u/0/d/1ZH_L8T2rBiLKHCajnuleebzrdaSMdajx=w1719-h818-iv1)
+With 6 interviewees participated in our research, key information are extracted from raw transcript data and listed as stick notes on Miro.
+![](https://lh3.google.com/u/0/d/1dlkZS3_WCoFFa-ncYH49cLjFurKMyyDl=w1719-h497-iv1)
+After repelling unneeded duplicate data and irrelevant information, we grouped the remaining data into several category for different purpose.
+![](https://lh3.google.com/u/0/d/1CawvktqhxbLwttMt6jEyYX8zTUJKuJXT=w1719-h497-iv1)
+As we analyzing these data categories, some ideas were summarized. In the "Influences" part, half of the participants mentioned going out and entertainment activities, so this could be the using scenario of our app. As most of the participants getting information from mobile apps, our idea of making an app are supported. Also some claimed that they only take a look when news pop up to them, so our information can pop up to users, and also more neutral. Participants have varying degrees of worries about user data fetching in the app. Consequently, the auto-locating function should be fully acknowledge to users and allow users to check the data gathered and report misrecording. Users' concern comes from multiple interview questions and is the most useful data. The epidemic risk, personnel density, and security of areas could be displayed on a map and present alert if users get into that area. Other concerns about technology and pathology could present to users as news or science article or researches to response their concern. Concerns about COVID situations could be present as in-time statistics.
+![](https://lh3.google.com/u/0/d/11-vSN5Swy6OVNtm25agIIOrKsPQi80c9=w1719-h497-iv1)
+
+# Design Process
+# Wireframe
+# Figma Prototype
+# User Test One with Figma Prototype
+......to be continue
