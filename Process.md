@@ -1,6 +1,6 @@
 # User investigation One
 We found participants of different backgrounds and different ages in China. In order to figure out users' needs in the late epidemic period and to find the using scenario of the product, interview questions are designed to find out users' daily habits, preferences, and their concerns, some questions contain comparation with early epidemic time. 
-![](https://lh3.google.com/u/0/d/1ZH_L8T2rBiLKHCajnuleebzrdaSMdajx=w1719-h818-iv1)
+![](https://drive.google.com/drive/folders/15OJXfWqwsM45iNOP7i25_YoeFe82vlJf)
 With 6 interviewees participated in our research, key information are extracted from raw transcript data and listed as stick notes on Miro.
 ![](https://lh3.google.com/u/0/d/1dlkZS3_WCoFFa-ncYH49cLjFurKMyyDl=w1719-h497-iv1)
 After repelling unneeded duplicate data and irrelevant information, we grouped the remaining data into several category for different purpose.
