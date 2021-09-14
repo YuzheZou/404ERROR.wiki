@@ -1,7 +1,7 @@
 ## Design Process
 ## User investigation One
 We found participants of different backgrounds and different ages in China. In order to figure out users' needs in the late epidemic period and to find the using scenario of the product, interview questions are designed to find out users' daily habits, preferences, and their concerns, some questions contain comparation with early epidemic time. 
-![](https://github.com/YuzheZou/404ERROR/blob/main/Research1/step1.jpg)
+![](https://github.com/YuzheZou/404ERROR/blob/main/UserInvestigationOne/step1.jpg)
 With 6 interviewees participated in our research, key information are extracted from raw transcript data and listed as stick notes on Miro.
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Research1/step2.jpg)
 After repelling unneeded duplicate data and irrelevant information, we grouped the remaining data into several category for different purpose.
