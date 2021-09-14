@@ -2,21 +2,21 @@
 In this project, our domain is to slow and stop the spread of COVID-19 among people by using big data analysis and data visualization. SARS-CoV-2 is spread mainly by coughing, sneezing, inhalation of droplets, and contact. SARS-CoV-2 has been detected in saliva samples. It means saliva is a potential route of transmission for COVID-19 (Li et al., 2020). Due to COVID-19 is highly contagious, it is important to find people who infected with COVID-19 and their close contacts. Moreover, there is no specific treatment for COVID-19 today, and too many drugs currently being tested in COVID-19 patients have an unknow efficacy profile (Cristina et al., 2020). Therefore, medical isolation of patients and their close contacts is now the most effective way to stop the spread of COVID-19.
 <br>
 How do we find COVID-19 patients around us and how do we know if we are a close contact of COVID-19? Our team focus on making a mobile application to help government and citizen avoid the impact of COVID-19 by using big data analysis and data visualization. Our team aim to make COVID-19 data and information available to users all the time. At the same time, the data of COVID-19 are easy for all to understand. The continued spread of COVID-19 has driven the collection of data on this disease and that prompted a desire to track its progress in order to better prepare for the emergence of new areas (Samet et al., 2020). In addition, our team want to locate and identify close contacts by tracking where patients have been. The most discussed approach is to enable digital contact tracking. Because contact tracing is a traditional epidemiological method used to track and limit the spread of infection in the absence of effective treatment (Redmiles, 2020).
-<br>
+<br><br>
 Reference<br>
 Elissa M, R. (2020 Nov 17). User Concerns 8 Tradeoffs in Technology-facilitated
 COVID-19 Response. Digital Government: Research and Practice, Volume 2, Issue
 1, Article No.:6, p1-12.<br>
-https://doi-org.ezproxy.library.uq.edu.au/10.1145/3428093<br>
+https://doi-org.ezproxy.library.uq.edu.au/10.1145/3428093<br><br>
 Li, Y., Ren, B., Peng, X., Hu, T., Li, J., Gong, T., Tang, B., Xu, X., & Zhou, X. (2020
 May 4). Saliva is a non-negligible factor in the spread of COVID-19. Molecular oral
 microbiology, Volume 35, Issue 4, p141-145.<br>
-https://doi-org.ezproxy.library.uq.edu.au/10.1111/bph.15072<br>
+https://doi-org.ezproxy.library.uq.edu.au/10.1111/bph.15072<br><br>
 Samet, H., Han, Y., Kastner, J., & Wei, H. (2020 Nov). Using Animation to Visualize
 Spatio-Temporal Varying COVID-19 Data. COVID-19: Proceedings of the 1st ACM
 SIGSPATIAL International Workshop on Modeling and Understanding the Spread of
 COVID-19, p53-62.<br>
-https://doi-org.ezproxy.library.uq.edu.au/10.1145/3423459.3430761<br>
+https://doi-org.ezproxy.library.uq.edu.au/10.1145/3423459.3430761<br><br>
 Scavone, C., Brusco, S., Bertini, M., Sportiello, L. Rafaniello, C., Zoccoli, A., Berrion,
 L., Racagni, G., Rossi, F., & Capuano, A. (2020 April 24). Current pharmacological
 treatments for COVID-19: What's next?. British Journal of Pharmacology, Volume
