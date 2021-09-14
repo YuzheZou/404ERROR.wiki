@@ -23,7 +23,7 @@ treatments for COVID-19: What's next?. British Journal of Pharmacology, Volume
 177, Issue 21, p4813-4824.<br>
 https://doi-org.ezproxy.library.uq.edu.au/10.1111/bph.15072<br><br>
 
-<b>Opportunity Space</b><br><br>
+## Opportunity Space<br><br>
 <b>Problem Space</b><br><br>
 Domain research results goes here:<br><br>
 <b>Opportunity Space</b><br><br>
