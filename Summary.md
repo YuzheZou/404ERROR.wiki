@@ -6,17 +6,21 @@ How do we find COVID-19 patients around us and how do we know if we are a close 
 ## Opportunity Space
 According to a review of the existing applications from google play app store, there are some applications that could grapple with the domain very well.<br><br>
 The first application is called COVIDSafe, which has been developed by the Australian Government Department of Health to help keep the community safe from coronavirus (COVID-19). The main purpose of this application is that it can update hotspots and track users’ location and help people control the spread of the COVID19 virus. This is a good tool to help control the epidemic in Australia. However, according to some user reviews, it can easily be seen that there are some shortcomings for this application. Many users are unsure whether the application is actually recording the data or whether the collected data is useful to the government. Also, they have to connect to the bluetooth when they use this application, and this operation consumes lots of battery power. Lastly, most people believe that QR health codes will be used in many more scenarios than this application.
+<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/MarketResearch/COVIDSafe1.png)
 ![](https://github.com/YuzheZou/404ERROR/blob/main/MarketResearch/COVIDSafe2.png)
 ![](https://github.com/YuzheZou/404ERROR/blob/main/MarketResearch/COVIDSafe3.png)
+<br>
 https://play.google.com/store/apps/details?id=au.gov.health.covidsafe
 <br>
 The second application is called Coronavirus Australia. The purpose of this application is to find relevant contact information, keeping track of official status and latest news. This tool allows people to quickly get up to speed on the latest outbreak situation, the latest government measures and the latest outbreak news. It is described as a very well-informed application. However, there are some points that need to be improved on this application. Some users have reported poor encapsulation of this application, such as most information opens in the web browser, instead of in the application, and it causes some bad experiences for users. Due to the news updates on it are slower than on other channels. This leads to people don’t using this application anymore.
-<br><br>
+<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/MarketResearch/COVIDAU1.png)
+![](https://github.com/YuzheZou/404ERROR/blob/main/MarketResearch/COVIDAU2.png)
+![](https://github.com/YuzheZou/404ERROR/blob/main/MarketResearch/COVIDAU3.png)
+<br>
+https://play.google.com/store/apps/details?id=au.gov.health.covid19<br>
 Overall, for these two apps, they all have the same shortcomings. They can not update the covid-19 news or data in time. Otherwise, some users respond that these apps don’t protect their privacy very well, and even privacy leaks. In fact, these apps are not that convenient to use, so how to make these apps easy to use could be a problem in future design.
-<br><br>
-
-https://play.google.com/store/apps/details?id=au.gov.health.covid19
 
 ## Reference<br>
 Elissa M, R. (2020 Nov 17). User Concerns 8 Tradeoffs in Technology-facilitated
