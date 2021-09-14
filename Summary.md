@@ -3,7 +3,7 @@ In this project, our domain is to slow and stop the spread of COVID-19 among peo
 <br>
 How do we find COVID-19 patients around us and how do we know if we are a close contact of COVID-19? Our team focus on making a mobile application to help government and citizen avoid the impact of COVID-19 by using big data analysis and data visualization. Our team aim to make COVID-19 data and information available to users all the time. At the same time, the data of COVID-19 are easy for all to understand. The continued spread of COVID-19 has driven the collection of data on this disease and that prompted a desire to track its progress in order to better prepare for the emergence of new areas (Samet et al., 2020). In addition, our team want to locate and identify close contacts by tracking where patients have been. The most discussed approach is to enable digital contact tracking. Because contact tracing is a traditional epidemiological method used to track and limit the spread of infection in the absence of effective treatment (Redmiles, 2020).
 <br><br>
-Reference<br>
+### Reference<br>
 Elissa M, R. (2020 Nov 17). User Concerns 8 Tradeoffs in Technology-facilitated
 COVID-19 Response. Digital Government: Research and Practice, Volume 2, Issue
 1, Article No.:6, p1-12.<br>
