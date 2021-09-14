@@ -11,7 +11,10 @@ As we analyzing these data categories, some ideas were summarized. In the "Influ
 
 
 ## Wireframe
-
+Based on the user survey results, the team designed the basic features of the app and created Wireframes.
+![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/1.png)
+![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/2.png)
+![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/3.png)
 ## Figma Prototype
 ## User Test One with Figma Prototype
 ......to be continue
