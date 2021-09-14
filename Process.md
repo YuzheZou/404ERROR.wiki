@@ -11,6 +11,7 @@ As we analyzing these data categories, some ideas were summarized. In the "Influ
 
 
 ## Wireframe
+
 ## Figma Prototype
 ## User Test One with Figma Prototype
 ......to be continue
