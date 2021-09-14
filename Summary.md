@@ -9,7 +9,6 @@ The first application is called COVIDSafe, which has been developed by the Austr
 ![](https://github.com/YuzheZou/404ERROR/blob/main/MarketResearch/COVIDSafe1.png)
 ![](https://github.com/YuzheZou/404ERROR/blob/main/MarketResearch/COVIDSafe2.png)
 ![](https://github.com/YuzheZou/404ERROR/blob/main/MarketResearch/COVIDSafe3.png)
-<br>
 https://play.google.com/store/apps/details?id=au.gov.health.covidsafe
 <br>
 The second application is called Coronavirus Australia. The purpose of this application is to find relevant contact information, keeping track of official status and latest news. This tool allows people to quickly get up to speed on the latest outbreak situation, the latest government measures and the latest outbreak news. It is described as a very well-informed application. However, there are some points that need to be improved on this application. Some users have reported poor encapsulation of this application, such as most information opens in the web browser, instead of in the application, and it causes some bad experiences for users. Due to the news updates on it are slower than on other channels. This leads to people don’t using this application anymore.
