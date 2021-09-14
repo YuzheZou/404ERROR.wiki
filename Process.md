@@ -16,6 +16,8 @@ Based on the user survey results, the team designed the basic features of the ap
 <b>For the InDanger and Confirmed pages:</b>
 <br>This application has no diagnostic function. The diagnosis came from data uploaded by the hospital.
 ## Figma Prototype
-
+The team created a Figma prototype for user testing.
+![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/FigmaPrototype.png)
+![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/withFlows.png)
 ## User Test One with Figma Prototype
 ......to be continue
