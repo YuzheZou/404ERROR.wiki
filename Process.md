@@ -19,5 +19,6 @@ Based on the user survey results, the team designed the basic features of the ap
 The team created a Figma prototype for user testing.
 ![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/FigmaPrototype.png)
 ![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/withFlows.png)
+https://www.figma.com/file/MgLz8SPTN72oaLYERrmoEX/DECO3500---Prototype?node-id=0%3A1
 ## User Test One with Figma Prototype
 ......to be continue
