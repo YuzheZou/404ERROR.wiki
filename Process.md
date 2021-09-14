@@ -13,7 +13,9 @@ Based on the user survey results, the team designed the basic features of the ap
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/1.png)
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/2.png)
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/3.png)
-<b>For the InDanger and Confirmed pages：</b><br>This application has no diagnostic function. The diagnosis came from data uploaded by the hospital.
+<b>For the InDanger and Confirmed pages:</b>
+<br>This application has no diagnostic function. The diagnosis came from data uploaded by the hospital.
 ## Figma Prototype
+
 ## User Test One with Figma Prototype
 ......to be continue
