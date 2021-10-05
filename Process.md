@@ -22,7 +22,14 @@ The team created a Figma prototype for initial user evaluation.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/withFlows.png)<br>
 https://www.figma.com/file/MgLz8SPTN72oaLYERrmoEX/DECO3500---Prototype?node-id=0%3A1<br>
 ## Initial User Evaluation with Figma Prototype
-......to be continue<br>
+Time on Task and additional questions are decided as evaluation methods at this stage. 10 participants engaged in the testing session and they were given 5 different tasks to complete, and the time cost will be recorded. After this activity, participants were asked 5 questions which mainly about the experience and feelings of the prototype. Finally, there was an open-ended activity, that is to provide 3 different scenarios to participants and ask them to use the prototype whatever they believe is reasonable. This is to observe which function they would like to use and how they would use it in different scenario.
+According to the result data of Time on Task, task 1 & 2 have a much higher time cost than expected, which means the design of the homepage and map is irrational and needs improvement with high priority. Task 3-5 have a higher time cost but some participants reached our expectation, so articles, user info and appointment functions can be improved in some aspects.
+![](https://github.com/YuzheZou/404ERROR/blob/main/UserEvaluation/step1.jpg)
+![](https://github.com/YuzheZou/404ERROR/blob/main/UserEvaluation/step2.jpg)
+After analyzing the answers of these questions, some general problems were found, such as the health tree is hard to understand, the map is not clear enough, and there are too many elements on the screen. This is probably because of information overload, and that will cause some confusion to users. So we need to reduce users' cognition load. The nav bar is also mentioned several times and participants often can not realise where they are. As it is always important to present system status, the nav bar should also be improved and demonstrate users' current position in the system. Another feedback that worth noting is system structure. Few participants mentioned the difficulty of locationg specific function such as COVID articles. In this case, function structure could be rearranged and make each function easy to access. Other feedback such as layout and colors are planned for further improvement.
+![](https://github.com/YuzheZou/404ERROR/blob/main/UserEvaluation/step3.jpg)
+![](https://github.com/YuzheZou/404ERROR/blob/main/UserEvaluation/step4.jpg)
+![](https://github.com/YuzheZou/404ERROR/blob/main/UserEvaluation/step5.jpg)
 ## Modifications and Improvements Based on Initial User Evaluation
 <b>Navigation Bar</b><br>
 Appear on every page and highlight the function in use<br>
