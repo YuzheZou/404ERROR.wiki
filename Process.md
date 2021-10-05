@@ -35,3 +35,6 @@ Became a standalone function<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/ArticleFunctions.png)<br>
 <b>User Tutorial</b><br>
 Tutorials will be added to help new users familiarize themselves with the application<br>
+https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500-Prototype-Copy?node-id=1%3A5<br>
+## Formal User Test
+......to be continue<br>
