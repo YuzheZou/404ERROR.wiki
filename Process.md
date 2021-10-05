@@ -17,13 +17,13 @@ Based on the user survey results, the team designed the basic features of the ap
 <b>For the InDanger and Confirmed pages:</b><br>
 This application has no diagnostic function. The diagnosis came from data uploaded by the hospital.
 ## Figma Prototype
-The team created a Figma prototype for initial user testing.<br>
+The team created a Figma prototype for initial user evaluation.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/FigmaPrototype.png)<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/withFlows.png)<br>
 https://www.figma.com/file/MgLz8SPTN72oaLYERrmoEX/DECO3500---Prototype?node-id=0%3A1<br>
-## Initial User Testing with Figma Prototype
+## Initial User Evaluation with Figma Prototype
 ......to be continue<br>
-## Modifications and Improvements Based on Initial User Testing
+## Modifications and Improvements Based on Initial User Evaluation
 <b>Navigation Bar</b><br>
 Appear on every page and highlight the function in use<br>
 <b>COVID-19 Map</b><br>
@@ -35,5 +35,5 @@ Became a standalone function<br>
 <b>User Tutorial</b><br>
 Tutorials will be added to help new users familiarize themselves with the application<br>
 https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500-Prototype-Copy?node-id=1%3A5<br>
-## Formal User Testing
+## Formal User Evaluation
 ......to be continue<br>
