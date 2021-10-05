@@ -22,9 +22,9 @@ The team created a Figma prototype for initial user testing.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/FigmaPrototype.png)<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/withFlows.png)<br>
 https://www.figma.com/file/MgLz8SPTN72oaLYERrmoEX/DECO3500---Prototype?node-id=0%3A1<br>
-## Initial User Test with Figma Prototype
+## Initial User Testing with Figma Prototype
 ......to be continue<br>
-## Modifications and Improvements Based on Initial User Test
+## Modifications and Improvements Based on Initial User Testing
 <b>Navigation Bar</b><br>
 Appear on every page and highlight the function in use<br>
 <b>COVID-19 Map</b><br>
@@ -36,5 +36,5 @@ Became a standalone function<br>
 <b>User Tutorial</b><br>
 Tutorials will be added to help new users familiarize themselves with the application<br>
 https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500-Prototype-Copy?node-id=1%3A5<br>
-## Formal User Test
+## Formal User Testing
 ......to be continue<br>
