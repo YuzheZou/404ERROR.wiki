@@ -27,3 +27,4 @@ https://www.figma.com/file/MgLz8SPTN72oaLYERrmoEX/DECO3500---Prototype?node-id=0
 ## Modifications and Improvements Based on Initial User Test
 <b>Navigation Bar</b><br>
 Appear on every page and highlight the function in use<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/MapPages.png)
