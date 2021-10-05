@@ -7,7 +7,7 @@ After repelling unneeded duplicate data and irrelevant information, we grouped t
 ![](https://github.com/YuzheZou/404ERROR/blob/main/UserInvestigationOne/step3.jpg)<br>
 As we analyzing these data categories, some ideas were summarized. In the "Influences" part, half of the participants mentioned going out and entertainment activities, so this could be the using scenario of our app. As most of the participants getting information from mobile apps, our idea of making an app are supported. Also some claimed that they only take a look when news pop up to them, so our information can pop up to users, and also more neutral. Participants have varying degrees of worries about user data fetching in the app. Consequently, the auto-locating function should be fully acknowledge to users and allow users to check the data gathered and report misrecording. Users' concern comes from multiple interview questions and is the most useful data. The epidemic risk, personnel density, and security of areas could be displayed on a map and present alert if users get into that area. Other concerns about technology and pathology could present to users as news or science article or researches to response their concern. Concerns about COVID situations could be present as in-time statistics.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/UserInvestigationOne/step4.jpg)<br>
-<b>Protocol, Transcript & Analysis Result:</b><br>
+**Protocol, Transcript & Analysis Result:**
 https://docs.google.com/document/d/17E-Exqg_xCdh_AfEF_5gwA5w8kqCcrRJz8aGbLBARso/edit?usp=sharing<br>
 ## Wireframe
 Based on the user survey results, the team designed the basic features of the app and created Wireframes.<br>
