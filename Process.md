@@ -27,4 +27,11 @@ https://www.figma.com/file/MgLz8SPTN72oaLYERrmoEX/DECO3500---Prototype?node-id=0
 ## Modifications and Improvements Based on Initial User Test
 <b>Navigation Bar</b><br>
 Appear on every page and highlight the function in use<br>
+<b>COVID-19 Map</b><br>
+Divided into three different small pages<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/MapPages.png)
+<b>COVID-19 Article</b><br>
+Became a standalone function<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/ArticleFunctions.png)
+<b>User Tutorial</b><br>
+Tutorials will be added to help new users familiarize themselves with the application<br>
