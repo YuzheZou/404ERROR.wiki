@@ -1,4 +1,3 @@
-## Design Process
 ## User Investigation
 We found participants of different backgrounds and different ages in China. In order to figure out users' needs in the late epidemic period and to find the using scenario of the product, interview questions are designed to find out users' daily habits, preferences, and their concerns, some questions contain comparation with early epidemic time.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/UserInvestigationOne/step1.jpg)<br>
