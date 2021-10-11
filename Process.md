@@ -56,6 +56,7 @@ Became a standalone function<br>
 https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500---Prototype-ver2.0?node-id=1%3A5<br>
 ## Week 10 Stand Ups
 After the presentation in week 10, the teaching team hoped that the development team could develop two different prototypes as soon as possible on the existing basis to meet the needs of different users. The development team discussed this suggestion and worked out the next development process.<br>
+<b>Future Plan</b><br>
 Additional Survey
         - Gather user input to develop two prototypes based on existing ones<br>
 Programming 
