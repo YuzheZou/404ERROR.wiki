@@ -42,7 +42,7 @@ Divided into three different small pages<br>
 <b>COVID-19 Article</b><br>
 Became a standalone function<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/ArticleFunctions.png)<br>
-https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500-Prototype-Copy?node-id=1%3A5<br>
+https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500---Prototype-ver2.0?node-id=1%3A5<br>
 ## Additional Survey
 ......to be continue<br>
 ## Formal User Evaluation
