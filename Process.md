@@ -45,5 +45,7 @@ Became a standalone function<br>
 https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500---Prototype-ver2.0?node-id=1%3A5<br>
 ## Additional Survey
 ......to be continue<br>
+## Modifications and Improvements Based on Additional Survey
+......to be continue<br>
 ## Formal User Evaluation
 ......to be continue<br>
