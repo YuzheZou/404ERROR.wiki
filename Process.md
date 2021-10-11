@@ -10,14 +10,14 @@ As we analyzing these data categories, some ideas were summarized. In the "Influ
 **Protocol, Transcript & Analysis Result:**<br>
 https://docs.google.com/document/d/17E-Exqg_xCdh_AfEF_5gwA5w8kqCcrRJz8aGbLBARso/edit?usp=sharing<br>
 ## Wireframe
-Based on the user survey results, the team designed the basic features of the app and created Wireframes.<br>
+Basic Wireframes based on the user survey results.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/1.png)<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/2.png)<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/3.png)<br>
 <b>For the InDanger and Confirmed pages:</b><br>
 This application has no diagnostic function. The diagnosis came from data uploaded by the hospital.
 ## Figma Prototype
-The team created a Figma prototype for initial user evaluation.<br>
+Figma prototype for initial user evaluation.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/FigmaPrototype.png)<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/withFlows.png)<br>
 https://www.figma.com/file/MgLz8SPTN72oaLYERrmoEX/DECO3500---Prototype?node-id=0%3A1<br>
