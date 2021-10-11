@@ -44,7 +44,9 @@ Became a standalone function<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/ArticleFunctions.png)<br>
 https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500---Prototype-ver2.0?node-id=1%3A5<br>
 ## Additional Survey
-......to be continue<br>
+To develop two prototypes to meet the different needs of different user groups, the development team designed an Additional Survey to collect user comments.<br>
+The questionnaire uses a scoring method to ask respondents to rate the functions in the original prototype from two aspects (Functionality from rigorous to intuitive, Frequency of use from low to high).<br>
+Based on the findings, the development team split the original prototype into two prototypes. The first prototype features COVID-19 statistics, COVID-19 map and COVID-19 articles. The second prototype features health tree, COVID-19 map and hospital services. The basic attributes of the COVID-19 maps as prototypes MVP remain unchanged.<br>
 ## Modifications and Improvements Based on Additional Survey
 ......to be continue<br>
 ## Formal User Evaluation
