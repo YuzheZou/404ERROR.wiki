@@ -32,6 +32,8 @@ After analyzing the answers of these questions, some general problems were found
 ![](https://github.com/YuzheZou/404ERROR/blob/main/UserEvaluation/step5.jpg)
 **Protocol, Transcript & Analysis Result:** [Link](https://docs.google.com/document/d/1zrEO7fgBpliqIC2RhCbQmksA7I64pJm8XxZGLJ2RW20/edit?usp=sharing)
 ## Modifications and Improvements Based on Initial User Evaluation
+<b>User Tutorial</b><br>
+Tutorials will be added to help new users familiarize themselves with the application<br>
 <b>Navigation Bar</b><br>
 Appear on every page and highlight the function in use<br>
 <b>COVID-19 Map</b><br>
@@ -40,8 +42,8 @@ Divided into three different small pages<br>
 <b>COVID-19 Article</b><br>
 Became a standalone function<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/ArticleFunctions.png)<br>
-<b>User Tutorial</b><br>
-Tutorials will be added to help new users familiarize themselves with the application<br>
 https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500-Prototype-Copy?node-id=1%3A5<br>
+## Additional Survey
+......to be continue<br>
 ## Formal User Evaluation
 ......to be continue<br>
