@@ -21,6 +21,17 @@ Figma prototype for initial user evaluation.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/FigmaPrototype.png)<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/withFlows.png)<br>
 https://www.figma.com/file/MgLz8SPTN72oaLYERrmoEX/DECO3500---Prototype?node-id=0%3A1<br>
+## Week 8 Stand Ups
+After the presentation in week 8, the development team did not receive many suggestions for improvement from the teaching team and students. The teaching team expects the development team to stay on schedule.<br>
+<b>Future Plan</b><br>
+User Test 
+        - User test and research discussions based on the Figma prototype<br>
+Start Programming 
+        - Use HTML language to write user interface and basic functions<br>
+Formal User Test 
+        - User testing and improvement with code-based prototype<br>
+Final Prototype 
+        - According to the future user test results and research results to complete the prototype<br>
 ## Initial User Evaluation with Figma Prototype
 Time on Task and additional questions are decided as evaluation methods at this stage. 10 participants engaged in the testing session and they were given 5 different tasks to complete, and the time cost will be recorded. After this activity, participants were asked 5 questions which mainly about the experience and feelings of the prototype. Finally, there was an open-ended activity, that is to provide 3 different scenarios to participants and ask them to use the prototype whatever they believe is reasonable. This is to observe which function they would like to use and how they would use it in different scenario.
 According to the result data of Time on Task, task 1 & 2 have a much higher time cost than expected, which means the design of the homepage and map is irrational and needs improvement with high priority. Task 3-5 have a higher time cost but some participants reached our expectation, so articles, user info and appointment functions can be improved in some aspects.
@@ -43,6 +54,8 @@ Divided into three different small pages<br>
 Became a standalone function<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/ArticleFunctions.png)<br>
 https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500---Prototype-ver2.0?node-id=1%3A5<br>
+## Week 10 Stand Ups
+
 ## Additional Survey
 To develop two prototypes to meet the different needs of different user groups, the development team designed an Additional Survey to collect user comments.<br>
 The questionnaire uses a scoring method to ask respondents to rate the functions in the original prototype from two aspects (Functionality from rigorous to intuitive, Frequency of use from low to high).<br>
