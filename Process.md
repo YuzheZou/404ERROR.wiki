@@ -53,6 +53,7 @@ Based on the findings, the development team split the original prototype into tw
 https://docs.google.com/document/d/160dp2FMJGB4ydc84dFlH6RnCXBfc2q4OhekWANbMvxY/edit#<br>
 ## Modifications and Improvements Based on Additional Survey
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/TwoPrototype.png)<br>
+https://www.figma.com/file/FblqFI1q04u8UJxl8ISOI7/DECO3500---Prototype-ver3.0?node-id=0%3A1<br>
 ## Formal User Evaluation
 ......to be continue<br>
 ## Modifications and Improvements Based on Formal User Evaluation
