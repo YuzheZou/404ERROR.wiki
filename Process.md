@@ -24,11 +24,11 @@ https://www.figma.com/file/MgLz8SPTN72oaLYERrmoEX/DECO3500---Prototype?node-id=0
 ## Week 8 Stand Ups
 After the presentation in week 8, the development team did not receive many suggestions for improvement from the teaching team and students. The teaching team expects the development team to stay on schedule.<br>
 <b>Future Plan</b><br>
-User Test 
+Initial User Evaluation
         - User test and research discussions based on the Figma prototype<br>
 Start Programming 
         - Use HTML language to write user interface and basic functions<br>
-Formal User Test 
+Formal User Evaluation
         - User testing and improvement with code-based prototype<br>
 Final Prototype 
         - According to the future user test results and research results to complete the prototype<br>
@@ -55,6 +55,15 @@ Became a standalone function<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/ArticleFunctions.png)<br>
 https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500---Prototype-ver2.0?node-id=1%3A5<br>
 ## Week 10 Stand Ups
+After the presentation in week 10, the teaching team hoped that the development team could develop two different prototypes as soon as possible on the existing basis to meet the needs of different users. The development team discussed this suggestion and worked out the next development process.<br>
+Additional Survey
+        - Gather user input to develop two prototypes based on existing ones<br>
+Programming 
+        - Finish the prototype functions<br>
+Formal User Testing
+        - Formal user testing and improvement with code-based prototype<br>
+Final Prototype 
+        - According to the formal testing results and research results to complete the prototype<br>
 
 ## Additional Survey
 To develop two prototypes to meet the different needs of different user groups, the development team designed an Additional Survey to collect user comments.<br>
