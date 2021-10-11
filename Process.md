@@ -47,7 +47,8 @@ https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500---Prototype-ver2.0?no
 To develop two prototypes to meet the different needs of different user groups, the development team designed an Additional Survey to collect user comments.<br>
 The questionnaire uses a scoring method to ask respondents to rate the functions in the original prototype from two aspects (Functionality from rigorous to intuitive, Frequency of use from low to high).<br>
 Based on the findings, the development team split the original prototype into two prototypes. The first prototype features COVID-19 statistics, COVID-19 map and COVID-19 articles. The second prototype features health tree, COVID-19 map and hospital services. The basic attributes of the COVID-19 maps as prototypes MVP remain unchanged.<br>
-
+![](https://github.com/YuzheZou/404ERROR/blob/main/AdditionalSurvey/Additional Survey1.png)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/AdditionalSurvey/Additional Survey2.png)<br>
 **Protocol, Transcript & Analysis Result:**<br>
 https://docs.google.com/document/d/160dp2FMJGB4ydc84dFlH6RnCXBfc2q4OhekWANbMvxY/edit#<br>
 ## Modifications and Improvements Based on Additional Survey
