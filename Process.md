@@ -52,7 +52,7 @@ Based on the findings, the development team split the original prototype into tw
 **Protocol, Transcript & Analysis Result:**<br>
 https://docs.google.com/document/d/160dp2FMJGB4ydc84dFlH6RnCXBfc2q4OhekWANbMvxY/edit#<br>
 ## Modifications and Improvements Based on Additional Survey
-......to be continue<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/TwoPrototype.png)<br>
 ## Formal User Evaluation
 ......to be continue<br>
 ## Modifications and Improvements Based on Formal User Evaluation
