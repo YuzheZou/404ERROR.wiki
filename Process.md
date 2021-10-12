@@ -4,22 +4,22 @@ We found participants of different backgrounds and different ages in China. In o
 With 6 interviewees participated in our research, key information are extracted from raw transcript data and listed as stick notes on Miro.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserInvestigationOne/step2.jpg)<br>
 After repelling unneeded duplicate data and irrelevant information, we grouped the remaining data into several category for different purpose.<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/UserInvestigationOne/step3.jpg)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserInvestigationOne/step3.jpg)<br>
 As we analyzing these data categories, some ideas were summarized. In the "Influences" part, half of the participants mentioned going out and entertainment activities, so this could be the using scenario of our app. As most of the participants getting information from mobile apps, our idea of making an app are supported. Also some claimed that they only take a look when news pop up to them, so our information can pop up to users, and also more neutral. Participants have varying degrees of worries about user data fetching in the app. Consequently, the auto-locating function should be fully acknowledge to users and allow users to check the data gathered and report misrecording. Users' concern comes from multiple interview questions and is the most useful data. The epidemic risk, personnel density, and security of areas could be displayed on a map and present alert if users get into that area. Other concerns about technology and pathology could present to users as news or science article or researches to response their concern. Concerns about COVID situations could be present as in-time statistics.<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/UserInvestigationOne/step4.jpg)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserInvestigationOne/step4.jpg)<br>
 **Protocol, Transcript & Analysis Result:**<br>
 https://docs.google.com/document/d/17E-Exqg_xCdh_AfEF_5gwA5w8kqCcrRJz8aGbLBARso/edit?usp=sharing<br>
 ## Wireframe
 Basic Wireframes based on the user survey results.<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/1.png)<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/2.png)<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/Wireframes/3.png)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/Wireframes/1.png)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/Wireframes/2.png)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/Wireframes/3.png)<br>
 <b>For the InDanger and Confirmed pages:</b><br>
 This application has no diagnostic function. The diagnosis came from data uploaded by the hospital.
 ## Figma Prototype
 Figma prototype for initial user evaluation.<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/FigmaPrototype.png)<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/FigmaPrototype/withFlows.png)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/FigmaPrototype/FigmaPrototype.png)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/FigmaPrototype/withFlows.png)<br>
 https://www.figma.com/file/MgLz8SPTN72oaLYERrmoEX/DECO3500---Prototype?node-id=0%3A1<br>
 ## Week 8 Stand Ups
 After the presentation in week 8, the development team did not receive many suggestions for improvement from the teaching team and students. The teaching team expects the development team to stay on schedule.<br>
@@ -35,12 +35,12 @@ Final Prototype
 ## Initial User Evaluation with Figma Prototype
 Time on Task and additional questions are decided as evaluation methods at this stage. 10 participants engaged in the testing session and they were given 5 different tasks to complete, and the time cost will be recorded. After this activity, participants were asked 5 questions which mainly about the experience and feelings of the prototype. Finally, there was an open-ended activity, that is to provide 3 different scenarios to participants and ask them to use the prototype whatever they believe is reasonable. This is to observe which function they would like to use and how they would use it in different scenario.
 According to the result data of Time on Task, task 1 & 2 have a much higher time cost than expected, which means the design of the homepage and map is irrational and needs improvement with high priority. Task 3-5 have a higher time cost but some participants reached our expectation, so articles, user info and appointment functions can be improved in some aspects.
-![](https://github.com/YuzheZou/404ERROR/blob/main/UserEvaluation/step1.jpg)
-![](https://github.com/YuzheZou/404ERROR/blob/main/UserEvaluation/step2.jpg)
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step1.jpg)
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step2.jpg)
 After analyzing the answers of these questions, some general problems were found, such as the health tree is hard to understand, the map is not clear enough, and there are too many elements on the screen. This is probably because of information overload, and that will cause some confusion to users. So we need to reduce users' cognition load. The nav bar is also mentioned several times and participants often can not realise where they are. As it is always important to present system status, the nav bar should also be improved and demonstrate users' current position in the system. Another feedback that worth noting is system structure. Few participants mentioned the difficulty of locationg specific function such as COVID articles. In this case, function structure could be rearranged and make each function easy to access. Other feedback such as layout and colors are planned for further improvement.
-![](https://github.com/YuzheZou/404ERROR/blob/main/UserEvaluation/step3.jpg)
-![](https://github.com/YuzheZou/404ERROR/blob/main/UserEvaluation/step4.jpg)
-![](https://github.com/YuzheZou/404ERROR/blob/main/UserEvaluation/step5.jpg)
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step3.jpg)
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step4.jpg)
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step5.jpg)
 **Protocol, Transcript & Analysis Result:** [Link](https://docs.google.com/document/d/1zrEO7fgBpliqIC2RhCbQmksA7I64pJm8XxZGLJ2RW20/edit?usp=sharing)
 ## Modifications and Improvements Based on Initial User Evaluation
 <b>User Tutorial</b><br>
@@ -49,10 +49,10 @@ Tutorials will be added to help new users familiarize themselves with the applic
 Appear on every page and highlight the function in use<br>
 <b>COVID-19 Map</b><br>
 Divided into three different small pages<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/MapPages.png)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/Modifications&Improvements/MapPages.png)<br>
 <b>COVID-19 Article</b><br>
 Became a standalone function<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/ArticleFunctions.png)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/Modifications&Improvements/ArticleFunctions.png)<br>
 https://www.figma.com/file/v17d2JDF4qc6UwewzDOOrC/DECO3500---Prototype-ver2.0?node-id=1%3A5<br>
 ## Week 10 Stand Ups
 After the presentation in week 10, the teaching team hoped that the development team could develop two different prototypes as soon as possible on the existing basis to meet the needs of different users. The development team discussed this suggestion and worked out the next development process.<br>
@@ -70,12 +70,12 @@ Final Prototype
 To develop two prototypes to meet the different needs of different user groups, the development team designed an Additional Survey to collect user comments.<br>
 The questionnaire uses a scoring method to ask respondents to rate the functions in the original prototype from two aspects (Functionality from rigorous to intuitive, Frequency of use from low to high).<br>
 Based on the findings, the development team split the original prototype into two prototypes. The first prototype features COVID-19 statistics, COVID-19 map and COVID-19 articles. The second prototype features health tree, COVID-19 map and hospital services. The basic attributes of the COVID-19 maps as prototypes MVP remain unchanged.<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/AdditionalSurvey/AdditionalSurvey2.jpg)<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/AdditionalSurvey/AdditionalSurvey1.jpg)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/AdditionalSurvey/AdditionalSurvey2.jpg)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/AdditionalSurvey/AdditionalSurvey1.jpg)<br>
 **Protocol, Transcript & Analysis Result:**<br>
 https://docs.google.com/document/d/160dp2FMJGB4ydc84dFlH6RnCXBfc2q4OhekWANbMvxY/edit?usp=sharing<br>
 ## Modifications and Improvements Based on Additional Survey
-![](https://github.com/YuzheZou/404ERROR/blob/main/Modifications&Improvements/TwoPrototype.png)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/Modifications&Improvements/TwoPrototype.png)<br>
 https://www.figma.com/file/FblqFI1q04u8UJxl8ISOI7/DECO3500---Prototype-ver3.0?node-id=0%3A1<br>
 ## Formal User Evaluation
 ......to be continue<br>
