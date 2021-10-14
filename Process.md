@@ -1,4 +1,6 @@
 ## User Investigation
+At the beginning of the team, we established the theme of the prototype project based on the field research proposed by one of the team members in his personal assignment: high-tech solutions to the global COVID-19 pandemic.<br>
+In order to understand our target users and their needs for better product development, we conducted user surveys for users in areas with COVID-19 cases in the post-epidemic era.<br>
 We found participants of different backgrounds and different ages in China. In order to figure out users' needs in the late epidemic period and to find the using scenario of the product, interview questions are designed to find out users' daily habits, preferences, and their concerns, some questions contain comparation with early epidemic time.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserInvestigationOne/step1.jpg)<br>
 With 6 interviewees participated in our research, key information are extracted from raw transcript data and listed as stick notes on Miro.<br>
@@ -10,6 +12,7 @@ As we analyzing these data categories, some ideas were summarized. In the "Influ
 **Protocol, Transcript & Analysis Result:**<br>
 https://docs.google.com/document/d/17E-Exqg_xCdh_AfEF_5gwA5w8kqCcrRJz8aGbLBARso/edit?usp=sharing<br>
 ## Wireframe
+After collecting and summarizing user requirements, we designed Wireframes to visualize the team's solution.<br>
 Basic Wireframes based on the user survey results.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/Wireframes/1.png)<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/Wireframes/2.png)<br>
@@ -17,6 +20,7 @@ Basic Wireframes based on the user survey results.<br>
 <b>For the InDanger and Confirmed pages:</b><br>
 This application has no diagnostic function. The diagnosis came from data uploaded by the hospital.
 ## Figma Prototype
+After the completion of Wireframes, we made Figma Prototype Ver1.0 in order to realize the initial interaction process of the Prototype and facilitate subsequent development.<br>
 Figma prototype for initial user evaluation.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/FigmaPrototype/FigmaPrototype.png)<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/FigmaPrototype/withFlows.png)<br>
@@ -33,16 +37,18 @@ Formal User Evaluation
 Final Prototype 
         - According to the future user test results and research results to complete the prototype<br>
 ## Initial User Evaluation with Figma Prototype
-Time on Task and additional questions are decided as evaluation methods at this stage. 10 participants engaged in the testing session and they were given 5 different tasks to complete, and the time cost will be recorded. After this activity, participants were asked 5 questions which mainly about the experience and feelings of the prototype. Finally, there was an open-ended activity, that is to provide 3 different scenarios to participants and ask them to use the prototype whatever they believe is reasonable. This is to observe which function they would like to use and how they would use it in different scenario.
-According to the result data of Time on Task, task 1 & 2 have a much higher time cost than expected, which means the design of the homepage and map is irrational and needs improvement with high priority. Task 3-5 have a higher time cost but some participants reached our expectation, so articles, user info and appointment functions can be improved in some aspects.
-![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step1.jpg)
-![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step2.jpg)
-After analyzing the answers of these questions, some general problems were found, such as the health tree is hard to understand, the map is not clear enough, and there are too many elements on the screen. This is probably because of information overload, and that will cause some confusion to users. So we need to reduce users' cognition load. The nav bar is also mentioned several times and participants often can not realise where they are. As it is always important to present system status, the nav bar should also be improved and demonstrate users' current position in the system. Another feedback that worth noting is system structure. Few participants mentioned the difficulty of locationg specific function such as COVID articles. In this case, function structure could be rearranged and make each function easy to access. Other feedback such as layout and colors are planned for further improvement.
-![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step3.jpg)
-![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step4.jpg)
-![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step5.jpg)
-**Protocol, Transcript & Analysis Result:** [Link](https://docs.google.com/document/d/1zrEO7fgBpliqIC2RhCbQmksA7I64pJm8XxZGLJ2RW20/edit?usp=sharing)
+After the Week 8 Stand Ups, the development team conducted a Initial User Evaluation using Figma Prototype as planned. The purpose of this evaluation is to test the rationality of the functional design and the rationality of the user interaction design. And collect user feedback and data for improving the prototype.<br>
+Time on Task and additional questions are decided as evaluation methods at this stage. 10 participants engaged in the testing session and they were given 5 different tasks to complete, and the time cost will be recorded. After this activity, participants were asked 5 questions which mainly about the experience and feelings of the prototype. Finally, there was an open-ended activity, that is to provide 3 different scenarios to participants and ask them to use the prototype whatever they believe is reasonable. This is to observe which function they would like to use and how they would use it in different scenario.<br>
+According to the result data of Time on Task, task 1 & 2 have a much higher time cost than expected, which means the design of the homepage and map is irrational and needs improvement with high priority. Task 3-5 have a higher time cost but some participants reached our expectation, so articles, user info and appointment functions can be improved in some aspects.<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step1.jpg)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step2.jpg)<br>
+After analyzing the answers of these questions, some general problems were found, such as the health tree is hard to understand, the map is not clear enough, and there are too many elements on the screen. This is probably because of information overload, and that will cause some confusion to users. So we need to reduce users' cognition load. The nav bar is also mentioned several times and participants often can not realise where they are. As it is always important to present system status, the nav bar should also be improved and demonstrate users' current position in the system. Another feedback that worth noting is system structure. Few participants mentioned the difficulty of locationg specific function such as COVID articles. In this case, function structure could be rearranged and make each function easy to access. Other feedback such as layout and colors are planned for further improvement.<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step3.jpg)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step4.jpg)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step5.jpg)<br>
+**Protocol, Transcript & Analysis Result:** [Link](https://docs.google.com/document/d/1zrEO7fgBpliqIC2RhCbQmksA7I64pJm8XxZGLJ2RW20/edit?usp=sharing)<br>
 ## Modifications and Improvements Based on Initial User Evaluation
+In response to the feedback results of the Initial User Evaluation, the development team modified the original prototype and officially launched the programming work.<br>
 <b>User Tutorial</b><br>
 Tutorials will be added to help new users familiarize themselves with the application<br>
 <b>Navigation Bar</b><br>
@@ -65,7 +71,6 @@ Formal User Testing
         - Formal user testing and improvement with code-based prototype<br>
 Final Prototype 
         - According to the formal testing results and research results to complete the prototype<br>
-
 ## Additional Survey
 To develop two prototypes to meet the different needs of different user groups, the development team designed an Additional Survey to collect user comments.<br>
 The questionnaire uses a scoring method to ask respondents to rate the functions in the original prototype from two aspects (Functionality from rigorous to intuitive, Frequency of use from low to high).<br>
