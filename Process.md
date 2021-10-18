@@ -100,4 +100,5 @@ The development team will make final refinements and improvements to the prototy
 **Protocol, Transcript & Analysis Result:**<br>
 https://docs.google.com/document/d/1yXuIJ0GVydQT2L6l3Xw6JGz5BEIGc5V-LjDNwpecGXI/edit?usp=sharing<br>
 ## Week 11 - Modifications and Improvements Based on Formal User Evaluation
-......to be continue<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/Modifications&Improvements/final1.png)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/Modifications&Improvements/final2.png)<br>
