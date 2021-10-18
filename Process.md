@@ -88,8 +88,13 @@ Time on Task and additional questions are decided as evaluation methods at this 
 The time cost of the participants in the COVID-Map-related tasks was much higher than expected based on the recorded results of time. This means that the design of the page is not right, and the problem is that the interactive button in the bottom right corner of the page for switching between maps is not obvious enough. There were also users who had difficulty finding user information pages.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal1.jpg)<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal2.jpg)<br>
-
+Based on the evaluation, the development team identified the following areas for improvement:<br>
+1. The interactive mode of the map page needs to be improved<br>
+2. A help button should be added to the map page<br>
+3. User page entry needs to be improved<br>
+4. The illustration proportion of the article page needs to be improved<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal3.jpg)<br>
+The development team will make final refinements and improvements to the prototypes.
 **Protocol, Transcript & Analysis Result:**<br>
 https://docs.google.com/document/d/1yXuIJ0GVydQT2L6l3Xw6JGz5BEIGc5V-LjDNwpecGXI/edit?usp=sharing<br>
 ## Week 11 - Modifications and Improvements Based on Formal User Evaluation
