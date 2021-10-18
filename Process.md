@@ -38,7 +38,7 @@ Final Prototype
         - According to the future user test results and research results to complete the prototype<br>
 ## Week 9 - Initial User Evaluation with Figma Prototype
 After the Week 8 Stand Ups, the development team conducted a Initial User Evaluation using Figma Prototype as planned. The purpose of this evaluation is to test the rationality of the functional design and the rationality of the user interaction design. And collect user feedback and data for improving the prototype.<br>
-Time on Task and additional questions are decided as evaluation methods at this stage. 10 participants engaged in the testing session and they were given 5 different tasks to complete, and the time cost will be recorded. After this activity, participants were asked 5 questions which mainly about the experience and feelings of the prototype. Finally, there was an open-ended activity, that is to provide 3 different scenarios to participants and ask them to use the prototype whatever they believe is reasonable. This is to observe which function they would like to use and how they would use it in different scenario.<br>
+Time on Task and additional questions are decided as evaluation methods at this stage. 10 participants engaged in the testing session and they were given 5 different tasks to complete, and the time cost data was recorded. After this activity, participants were asked 5 questions which mainly about the experience and feelings of the prototype. Finally, there was an open-ended activity, that is to provide 3 different scenarios to participants and ask them to use the prototype whatever they believe is reasonable. This is to observe which function they would like to use and how they would use it in different scenario.<br>
 According to the result data of Time on Task, task 1 & 2 have a much higher time cost than expected, which means the design of the homepage and map is irrational and needs improvement with high priority. Task 3-5 have a higher time cost but some participants reached our expectation, so articles, user info and appointment functions can be improved in some aspects.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step1.jpg)<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/step2.jpg)<br>
@@ -83,6 +83,12 @@ https://docs.google.com/document/d/160dp2FMJGB4ydc84dFlH6RnCXBfc2q4OhekWANbMvxY/
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/Modifications&Improvements/TwoPrototype.png)<br>
 https://www.figma.com/file/FblqFI1q04u8UJxl8ISOI7/DECO3500---Prototype-ver3.0?node-id=0%3A1<br>
 ## Week 11 - Formal User Evaluation
-......to be continue<br>
+After Additional Survey, the development team continued with the plan set out in the Week 10 Stand Ups to conduct a Formal User Evaluation with Prototype 1 and Prototype 2 modified after Additional Survey to collect user feedback for final modifications.<br>
+Time on Task and additional questions are decided as evaluation methods at this stage. 12 participants participated in the test and were equally divided into two groups, one for prototype 1 and the other for prototype 2. Participants in Prototype 1 were asked to complete 6 tasks, and participants in Prototype 2 were asked to complete 7 tasks. Their time cost data for tasks was recorded. After this activity, participants were asked 5 questions which mainly about the experience and feelings of the prototype.<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal1.jpg)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal2.jpg)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal3.jpg)<br>
+**Protocol, Transcript & Analysis Result:**<br>
+https://docs.google.com/document/d/1yXuIJ0GVydQT2L6l3Xw6JGz5BEIGc5V-LjDNwpecGXI/edit?usp=sharing<br>
 ## Week 11 - Modifications and Improvements Based on Formal User Evaluation
 ......to be continue<br>
