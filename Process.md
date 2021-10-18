@@ -1,5 +1,5 @@
 ## Week 5 - User Investigation
-At the beginning of the team, we established the theme of the prototype project based on the field research proposed by one of the team members in his personal assignment: high-tech solutions to the global COVID-19 pandemic.<br>
+At the beginning of the team, we established the theme of the prototype project based on the field research proposed by one of the team members in his personal assignment: high-tech solutions to the information blind area of global COVID-19 pandemic.<br>
 In order to understand our target users and their needs for better product development, we conducted user surveys for users in areas with COVID-19 cases in the post-epidemic era.<br>
 We found participants of different backgrounds and different ages in China. In order to figure out users' needs in the late epidemic period and to find the using scenario of the product, interview questions are designed to find out users' daily habits, preferences, and their concerns, some questions contain comparation with early epidemic time.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserInvestigationOne/step1.jpg)<br>
