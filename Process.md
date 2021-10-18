@@ -85,8 +85,10 @@ https://www.figma.com/file/FblqFI1q04u8UJxl8ISOI7/DECO3500---Prototype-ver3.0?no
 ## Week 11 - Formal User Evaluation
 After Additional Survey, the development team continued with the plan set out in the Week 10 Stand Ups to conduct a Formal User Evaluation with Prototype 1 and Prototype 2 modified after Additional Survey to collect user feedback for final modifications.<br>
 Time on Task and additional questions are decided as evaluation methods at this stage. 12 participants participated in the test and were equally divided into two groups, one for prototype 1 and the other for prototype 2. Participants in Prototype 1 were asked to complete 6 tasks, and participants in Prototype 2 were asked to complete 7 tasks. Their time cost data for tasks was recorded. After this activity, participants were asked 5 questions which mainly about the experience and feelings of the prototype.<br>
+The time cost of the participants in the COVID-Map-related tasks was much higher than expected based on the recorded results of time. This means that the design of the page is not right, and the problem is that the interactive button in the bottom right corner of the page for switching between maps is not obvious enough. There were also users who had difficulty finding user information pages.<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal1.jpg)<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal2.jpg)<br>
+
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal3.jpg)<br>
 **Protocol, Transcript & Analysis Result:**<br>
 https://docs.google.com/document/d/1yXuIJ0GVydQT2L6l3Xw6JGz5BEIGc5V-LjDNwpecGXI/edit?usp=sharing<br>
