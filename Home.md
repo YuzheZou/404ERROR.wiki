@@ -8,7 +8,7 @@ Kickstart Video:<br>
 https://www.youtube.com/watch?v=i8MenZN1q4M<br>
 <br>
 Information Sheet:<br>
-??<br>
+https://docs.google.com/document/d/1ILlqJ0-N57MKZ_nOhSBGi_Vy8s7jzB6XtryBO7bzDhs/edit?usp=sharing<br>
 Prototype 1<br>
 https://yuzhezou.github.io/Prototype1/statistics.html<br>
 Prototype 2<br>
