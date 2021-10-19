@@ -21,7 +21,7 @@ Overall, for these two apps, they all have the same shortcomings. They can not u
 Li, Y., Ren, B., Peng, X., Hu, T., Li, J., Gong, T., Tang, B., Xu, X., & Zhou, X. (2020
 May 4). Saliva is a non-negligible factor in the spread of COVID-19. Molecular oral
 microbiology, Volume 35, Issue 4, p141-145.<br>
-https://doi-org.ezproxy.library.uq.edu.au/10.1111/bph.15072<br><br>
+https://onlinelibrary.wiley.com/doi/10.1111/omi.12289<br><br>
 Redmiles, E, M. (2020 Nov 17). User Concerns 8 Tradeoffs in Technology-facilitated
 COVID-19 Response. Digital Government: Research and Practice, Volume 2, Issue
 1, Article No.:6, p1-12.<br>
