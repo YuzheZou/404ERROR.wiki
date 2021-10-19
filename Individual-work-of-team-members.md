@@ -1,6 +1,6 @@
 ## Yuzhe Zou
 * Participate in Conceptual design
-* Participate in Week 8 & Week 10 Stand Ups and summary recorder
+* Participate in Week 8 & Week 10 Stand Ups and record summary
 * Conduct user questionnaire survey
 * Creator of all user questionnaires and protocols design
 * Creator of Wireframes design
