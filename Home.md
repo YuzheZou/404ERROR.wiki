@@ -4,8 +4,9 @@ High Quality Print PDF:<br>
 https://github.com/YuzheZou/404ERROR/blob/main/img/Poster/Error404poster.pdf<br>
 
 ## Promotional Material
-Kickstart Video:<br>
+<b>Kickstart Video:</b><br>
 https://www.youtube.com/watch?v=i8MenZN1q4M<br>
-Information Sheet:<br>
+<br>
+<b>Information Sheet:</b><br>
 ??
 
