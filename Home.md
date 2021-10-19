@@ -1,3 +1,3 @@
-<b>Welcome to the 404ERROR wiki!</b><br><br>
-Conference poster & Promotional Material<br><br>
+## Welcome to the 404ERROR wiki!
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/Poster/Error404 poster.png)<br>
 Put here!!<br><br>
