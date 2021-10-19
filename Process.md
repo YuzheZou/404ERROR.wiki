@@ -96,7 +96,7 @@ Based on the evaluation, the development team identified the following areas for
 * User page entry needs to be improved<br>
 * The illustration proportion of the article page needs to be improved<br>
 ![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal3.jpg)<br><br>
-Protocol, Transcript & Analysis Result:<br>
+**Protocol, Transcript & Analysis Result:**
 https://docs.google.com/document/d/1yXuIJ0GVydQT2L6l3Xw6JGz5BEIGc5V-LjDNwpecGXI/edit?usp=sharing<br>
 ## Week 11 - Modifications and Improvements Based on Formal User Evaluation
 All known problems have been fixed. Two prototypes are ready for demonstration.
