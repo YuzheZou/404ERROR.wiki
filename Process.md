@@ -95,7 +95,7 @@ Based on the evaluation, the development team identified the following areas for
 2. A help button should be added to the map page<br>
 3. User page entry needs to be improved<br>
 4. The illustration proportion of the article page needs to be improved<br>
-![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal3.jpg)<br>
+![](https://github.com/YuzheZou/404ERROR/blob/main/img/UserEvaluation/formal3.jpg)<br><br>
 **Protocol, Transcript & Analysis Result:**<br>
 https://docs.google.com/document/d/1yXuIJ0GVydQT2L6l3Xw6JGz5BEIGc5V-LjDNwpecGXI/edit?usp=sharing<br>
 ## Week 11 - Modifications and Improvements Based on Formal User Evaluation
