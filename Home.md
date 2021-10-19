@@ -30,8 +30,8 @@ Visually display the user's health status. It can judge whether the user has a h
 Help users make NAT appointments and vaccine appointments.<br>
 
 ## Login Credentials
-Prototype 1 does not require users to log in.<br>
-Prototype 2 requires users to log in.<br>
+* Prototype 1 does not require users to log in.<br>
+* Prototype 2 requires users to log in.<br>
 Enter 1 in the user name - Healthy user account with green tree<br>
 Enter 2 in the user name - In danger user account with yellow tree<br>
 Enter 3 in the user name - Diagnosed with COVID-19 user account with grey tree<br>
