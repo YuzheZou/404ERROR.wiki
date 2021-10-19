@@ -5,12 +5,12 @@ https://github.com/YuzheZou/404ERROR/blob/main/img/Poster/Error404poster.pdf<br>
 
 ## Promotional Material
 Kickstart Video:<br>
-https://www.youtube.com/watch?v=i8MenZN1q4M<br>
+https://www.youtube.com/watch?v=i8MenZN1q4M<br><br>
 Information Sheet:<br>
-https://docs.google.com/document/d/1ILlqJ0-N57MKZ_nOhSBGi_Vy8s7jzB6XtryBO7bzDhs/edit?usp=sharing<br>
+https://docs.google.com/document/d/1ILlqJ0-N57MKZ_nOhSBGi_Vy8s7jzB6XtryBO7bzDhs/edit?usp=sharing<br><br>
 Prototype 1 - Information Center<br>
 Functions: COVID-19 Map, Epidemic data statistic, COVID-19 news & articles<br>
-https://yuzhezou.github.io/Prototype1/statistics.html<br>
+https://yuzhezou.github.io/Prototype1/statistics.html<br><br>
 Prototype 2 - Personal Services<br>
 Functions: COVID-19 Map, Hospital services, Health tree<br>
 https://yuzhezou.github.io/Prototype2/login.html<br>
