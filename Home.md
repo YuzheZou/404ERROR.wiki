@@ -6,7 +6,6 @@ https://github.com/YuzheZou/404ERROR/blob/main/img/Poster/Error404poster.pdf<br>
 ## Promotional Material
 Kickstart Video:<br>
 https://www.youtube.com/watch?v=i8MenZN1q4M<br>
-<br>
 Information Sheet:<br>
 https://docs.google.com/document/d/1ILlqJ0-N57MKZ_nOhSBGi_Vy8s7jzB6XtryBO7bzDhs/edit?usp=sharing<br>
 Prototype 1<br>
