@@ -1,23 +1,44 @@
 ## Yuzhe Zou
-* Conceptual design
-* User questionnaires and protocols design
+* Participate in Conceptual design
+* Participate in Week 8 & Week 10 Stand Ups and summary recorder
 * Conduct user questionnaire survey
+* Creator of all user questionnaires and protocols design
 * Creator of Wireframes design
 * Creator of Figma Prototype design and improvement iterations
-* Contributor to prototypes' code and improvement iterations
-* Contributor to Wiki page & Issues page & Github Repo
-* Creator to Demonstration Miro Board
+* Creator of Demonstration Miro Board
 * Creator of Demonstration Kickstart video
 * Creator of Week 8 & Week 10 Stand Ups Powerpoint Slides
-* Participate in Week 8 & Week 10 Stand Ups
+* Contributor of prototypes' code and improvement iterations
+* Contributor of Demonstration Conference Poster
+* Contributor of Wiki page & Issues page & Github Repo
 
 ## Cui Yue
-<br><br>
+* Participate in Conceptual design
+* Participate in Week 8 & Week 10 Stand Ups
+* Contributor of all user questionnaires and protocols design
+* Contributor of Wiki page & Github Repo
+* Creator of prototypes' code and improvement iterations
+* Summary recorder of all user questionnaires and surveys
+
 ## Yufeng Zheng
-<br><br>
+* Participate in Conceptual design
+* Participate in Week 8 & Week 10 Stand Ups
+* Conduct user questionnaire survey
+* Contributor to prototypes' code
+
 ## Manqian Yang
-<br><br>
-## Luobin Zhang
-<br><br>
+* Participate in Conceptual design
+* Participate in Week 8 & Week 10 Stand Ups
+* Conduct user questionnaire survey
+* Creator of Demonstration Conference Poster
+
 ## Jiasheng Li
-<br><br>
+* Participate in Conceptual design
+* Participate in Week 8 & Week 10 Stand Ups
+* Contributor of prototypes' code
+* Conduct user questionnaire survey
+
+## Luobin Zhang
+* Conduct user questionnaire survey
+* Participate in Week 8 Stand Up
+* Creator of Information Sheet
