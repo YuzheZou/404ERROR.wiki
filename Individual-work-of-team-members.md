@@ -1,13 +1,14 @@
 ## Yuzhe Zou
 * Participate in Conceptual design
-* Participate in Week 8 & Week 10 Stand Ups and record summary
+* Participate in Week 8 & Week 10 Stand Ups & Demonstration and record summary
+* Speaker of the final demonstration
 * Conduct user questionnaire survey
 * Creator of all user questionnaires and protocols design
 * Creator of Wireframes design
 * Creator of Figma Prototype design and improvement iterations
 * Creator of Demonstration Miro Board
 * Creator of Demonstration Kickstart video
-* Creator of Week 8 & Week 10 Stand Ups Powerpoint Slides
+* Creator of Week 8 & Week 10 Stand Ups & Demonstration Powerpoint Slides
 * Contributor of prototypes' code and improvement iterations
 * Contributor of Demonstration Conference Poster
 * Contributor of Wiki page & Issues page & Github Repo
