@@ -40,6 +40,7 @@
 * Conduct user questionnaire survey
 
 ## Luobin Zhang
+* Participate in Conceptual design
 * Conduct user questionnaire survey
 * Participate in Week 8 Stand Up
 * Creator of Information Sheet
